@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "PrismLibrary",
             "repo": "Prism",
-            "stars": 6873,
+            "stars": 6874,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -78,11 +78,11 @@
             "id": 2896461,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:10:00Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T09:08:51Z",
+            "open_issues": 2,
             "owner": "reactiveui",
             "repo": "Akavache",
-            "stars": 2547,
+            "stars": 2548,
             "topics": [
               "akavache",
               "c-sharp",
@@ -315,11 +315,11 @@
             "id": 715082,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:03:54Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T08:58:58Z",
+            "open_issues": 2,
             "owner": "reactiveui",
             "repo": "ReactiveUI",
-            "stars": 8561,
+            "stars": 8560,
             "topics": [
               "android",
               "csharp",
@@ -360,7 +360,7 @@
             "open_issues": 193,
             "owner": "MvvmCross",
             "repo": "MvvmCross",
-            "stars": 3920,
+            "stars": 3921,
             "topics": [
               "android",
               "c-sharp",
@@ -588,7 +588,7 @@
             "open_issues": 40,
             "owner": "microsoft",
             "repo": "WinUI-Gallery",
-            "stars": 3746,
+            "stars": 3747,
             "topics": [
               "fluent",
               "fluent-design",
@@ -1002,7 +1002,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:34:50.614Z",
+    "last_updated": "2026-11-28T21:37:41.373Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome UWP libs",
