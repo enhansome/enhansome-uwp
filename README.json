@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "PrismLibrary",
             "repo": "Prism",
-            "stars": 6874,
+            "stars": 6875,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -78,8 +78,8 @@
             "id": 2896461,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T17:24:04Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T02:36:37Z",
+            "open_issues": 2,
             "owner": "reactiveui",
             "repo": "Akavache",
             "stars": 2548,
@@ -315,8 +315,8 @@
             "id": 715082,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:28:30Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T03:20:50Z",
+            "open_issues": 1,
             "owner": "reactiveui",
             "repo": "ReactiveUI",
             "stars": 8560,
@@ -360,7 +360,7 @@
             "open_issues": 193,
             "owner": "MvvmCross",
             "repo": "MvvmCross",
-            "stars": 3921,
+            "stars": 3920,
             "topics": [
               "android",
               "c-sharp",
@@ -401,7 +401,7 @@
             "open_issues": 110,
             "owner": "Caliburn-Micro",
             "repo": "Caliburn.Micro",
-            "stars": 2866,
+            "stars": 2867,
             "topics": [
               "avalonia-ui",
               "c-sharp",
@@ -432,7 +432,7 @@
             "id": 9501756,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T10:24:13Z",
+            "last_commit": "2026-11-30T10:24:51Z",
             "open_issues": 3,
             "owner": "Catel",
             "repo": "Catel",
@@ -584,11 +584,11 @@
             "id": 155757874,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-26T13:15:51Z",
-            "open_issues": 40,
+            "last_commit": "2026-11-30T09:12:27Z",
+            "open_issues": 42,
             "owner": "microsoft",
             "repo": "WinUI-Gallery",
-            "stars": 3750,
+            "stars": 3751,
             "topics": [
               "fluent",
               "fluent-design",
@@ -624,7 +624,7 @@
             "open_issues": 64,
             "owner": "microsoft",
             "repo": "XamlBehaviors",
-            "stars": 794,
+            "stars": 795,
             "topics": []
           },
           "first_seen": "2026-08-28T23:29:22.378Z"
@@ -1002,7 +1002,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:38:02.367Z",
+    "last_updated": "2026-12-01T04:33:29.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome UWP libs",
